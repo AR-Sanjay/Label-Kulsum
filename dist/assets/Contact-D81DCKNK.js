@@ -1,0 +1,6 @@
+import{d as o,u as c,w as m,j as s,P as d,B as x,f as e,g,h as u,I as j}from"./index-CuQ8Jms7.js";/**
+ * @license lucide-react v0.468.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const h=o("Mail",[["rect",{width:"20",height:"16",x:"2",y:"4",rx:"2",key:"18n3k1"}],["path",{d:"m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7",key:"1ocrg3"}]]);function p(){c("Contact","Enquire about customised outfits, designer collections, embroidery job work, sampling and collaborations.");const l=m(),i=(a,r,n,t)=>s.jsxs("p",{className:"flex items-center gap-3",children:[s.jsx(a,{size:18,className:"shrink-0 text-gold"}),t?s.jsxs("a",{href:t,className:"nav-link",target:"_blank",rel:"noreferrer",children:[r,": ",n]}):s.jsxs("span",{children:[r,": ",n]})]});return s.jsxs(s.Fragment,{children:[s.jsx(d,{kicker:"Contact",title:"Let's begin a conversation."}),s.jsx(x,{children:s.jsxs("div",{className:"mx-auto grid max-w-[1500px] gap-16 md:grid-cols-[1fr_2fr]",children:[s.jsxs("div",{className:"space-y-4",children:[l.map(a=>i(g,a.label,`+${a.number}`,a.url)),i(h,"Email",e.email,`mailto:${e.email}`),i(j,"Instagram","@label_kulsum",e.instagram),e.location]}),s.jsx(u,{})]})})]})}export{p as default};
